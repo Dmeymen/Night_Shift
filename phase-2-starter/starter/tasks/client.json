@@ -1,8 +1,0 @@
-{
-  "ClientName": "catalogue-gate",
-  "SupportedIdentityProviders": ["CHOOSE_PROVIDER"],
-  "AllowedOAuthFlowsUserPoolClient": true,
-  "AllowedOAuthFlows": ["CHOOSE_FLOW"],
-  "AllowedOAuthScopes": ["CHOOSE_SIGN_IN_SCOPE", "CHOOSE_CLAIM_SCOPE"],
-  "CallbackURLs": ["CHOOSE_GATE_CALLBACK"]
-}
